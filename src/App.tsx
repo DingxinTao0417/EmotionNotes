@@ -16,7 +16,7 @@ export default function App() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
       <div className="w-full max-w-md rounded-2xl bg-white p-8 text-center shadow-lg">
-        <h1 className="text-3xl font-bold text-indigo-600">EmotioNotes</h1>
+        <h1 className="text-3xl font-bold text-indigo-600">EmotionNotes</h1>
         <p className="mt-2 text-slate-500">情绪日记与自我关怀</p>
         <p className="mt-6 rounded-lg bg-indigo-50 p-4 text-slate-700">{message}</p>
       </div>
